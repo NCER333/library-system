@@ -10,7 +10,8 @@ on:
 jobs:
   quality-checks:
     runs-on: ubuntu-latest
-
+    env:
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/library_db
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
