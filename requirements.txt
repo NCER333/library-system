@@ -4,6 +4,11 @@ sqlalchemy
 alembic
 psycopg[binary]
 pydantic
+email-validator
+pyjwt
+passlib[bcrypt]
+bcrypt==4.0.1
+httpx
 pytest
 ruff
 python-dotenv
