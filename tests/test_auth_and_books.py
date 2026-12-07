@@ -1,6 +1,6 @@
 import os
 
-os.environ["DATABASE_URL"] = "sqlite:///./test_lms.db"
+os.environ["DATABASE_URL"] = "sqlite:///./test_lms.db" #i dati vengono isolati per il test 
 
 from fastapi.testclient import TestClient  # noqa: E402
 from sqlalchemy import create_engine  # noqa: E402
@@ -9,7 +9,7 @@ from sqlalchemy.orm import sessionmaker  # noqa: E402
 from app.database import Base, get_db  # noqa: E402
 from app.main import app  # noqa: E402
 
-SQLALCHEMY_TEST_URL = "sqlite:///./test_lms.db"
+SQLALCHEMY_TEST_URL = "sqlite:///./test_lms.db" 
 engine = create_engine(SQLALCHEMY_TEST_URL, connect_args={"check_same_thread": False})
 TestingSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
