@@ -132,4 +132,4 @@ classDiagram
 | Schemas | Validate request and response data |
 | Alembic | Manage database migrations |
 | Tests | Verify application behavior |
-| GitHub Actions | Run automated quality checks |
+| GitHub Actions | Run automated quality checks 
