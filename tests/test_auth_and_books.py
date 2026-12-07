@@ -1,6 +1,7 @@
 import os
 
-os.environ["DATABASE_URL"] = "sqlite:///./test_lms.db" #i dati vengono isolati per il test 
+#i dati vengono isolati per il test 
+os.environ["DATABASE_URL"] = "sqlite:///./test_lms.db" 
 
 from fastapi.testclient import TestClient  # noqa: E402
 from sqlalchemy import create_engine  # noqa: E402
